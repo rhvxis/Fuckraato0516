@@ -50,8 +50,12 @@ its own simulation**:
 
 Both are reported to `/api/match/result` (capped at 999), giving the
 server an independent, per-client vote on whether the host's catches
-were legitimate. The third field, `wit.mv`, is **never assigned anywhere
-in the client** — it is always reported as 0 (a reserved/dead field).
+were legitimate. The third field, `wit.mv`, counts host-overspeed
+observations: a non-host client increments it when the host's own stream
+implies movement faster than 16 m/s (see spec-netcode.md). *Correction:
+an earlier version of this document called `wit.mv` a dead field that
+is always 0; that was wrong — the increment lives in the non-host branch
+of the binary-stream handler and is easy to miss.*
 
 ## Debug flags are properly gated
 

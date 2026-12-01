@@ -1,0 +1,48 @@
+# Reimplementation spec — Neon Escape
+
+This document indexes the specification set at a precision intended to
+make an independent, wire-compatible reimplementation of the Neon Escape
+client possible: same physics, same netcode, same game logic, same maps.
+Everything is derived from the two shipped builds (1.0.1+202612010409 and
+1.0.1+202612010822, logic-identical) and verified against a full live
+match capture (wire-capture-3.md).
+
+## The set
+
+| Area | Document | Contents |
+|---|---|---|
+| Movement & physics | spec-physics.md | Base speeds (runner 6.0 / hunter 6.3 m/s), the exponential accel model, slide/crouch, jump & double jump, step-up 0.45 m, the `vn.move` collision solver, pads/ziplines/lifts/movers, camera model |
+| Netcode | spec-netcode.md | Binary stream frame `[kind][count][12B records]` (slot, x/y/z i16 ÷400, yaw u8, anim u8, vx/vz i8, flags u8), send gating, host 10 Hz delta broadcast, anti-wallhack culling, hub WebRTC star (channels "u"/"r", signaling format), route decision, all 19 rq kinds with verbatim payloads, `m` envelopes |
+| Snapshots | spec-snapshot.md | The 1 Hz full-state object: every top-level key, `e[slot]` all 8 fields (state, prize, packed inventory, fx bitmask, catches, picked, zombie, rescue cards), `it[]`, missions `mi`, rescue `rp`/`rn`, infection `ix`, treasure `tr`/`cs` |
+| Tasks & items | spec-tasks-items.md | All 13 minigame kinds with per-level parameters, terminal generation (seeded, exclusion radii), rescue progress model, the one-mission-per-match scheduler and all 4 mission kinds, all 9 mechanical items with exact magnitudes/durations/cooldowns |
+| CPU AI | spec-cpu-ai.md | Both AI stacks (layered A* `Mn` for nav3 maps, flat A* `kn` otherwise), perception models, hunter chase/stamina/vertical pursuit, runner flee planning, infection job AI, treasure AI, every difficulty parameter traced to its read site |
+| Maps | ../data/maps/ | All 14 maps as JSON: runtime collider AABBs (28,058 total, harvested by executing the game's own `build()` functions), spawns, hunter box, jail, rescue points, exits, ziplines, terminals, mission spots, item points, pads, bounds; INDEX.md documents the encoding and per-map counts |
+| Wire reality check | wire-capture-3.md | The live capture all formats were verified against (2,776 frames, one full match) |
+| Game systems | complete-systems.md, rewards-and-requests.md, combat-and-jail.md | Modes, economy and reward formulas, gacha, battle pass, seasons, combat/jail state machine, host validation (doReq / mvCheck) |
+| Accounts & backend | admin-surface.md, wire-capture-2.md, pipeline-and-protocol.md | Auth/account model, RTDB layout and measured rules, the `/api/*` surface and its Origin gate, staff roles |
+| Anti-cheat | anti-cheat.md, anti-cheat-2.md | rqOk gate, mvCheck movement validation, sus taxonomy, witness system |
+
+## Corrections folded into this set
+
+- The relay frame has **no trailing byte**: it is `[kind][count][records]`;
+  the last record's flags byte was misread as a trailer in the first
+  capture write-up (fixed in wire-capture-3.md).
+- `wit.mv` is **not** a dead field: non-host clients increment it when the
+  host's stream implies >16 m/s movement (fixed in anti-cheat-2.md).
+- `rescue`/`call`/`lock` are whitelisted in the rq gate but have no send
+  site and no host handler in 0822; rescue actually flows through the
+  position stream's flags bit1. Conversely `glass`/`mh`/`rstop` are sent
+  via `req()` but are not whitelisted — from remote clients they always
+  draw `badrq` and only work host-locally.
+- In escape mode, exits open only when tasks are complete **and**
+  remaining time is at most half the match length.
+- Tasks give no direct prize; runner prize is survival time (100 yen/s).
+
+## Known open items (marked UNRESOLVED in their documents)
+
+Near clip plane literal; the expression generating hunter release times;
+capsule hover offset and gun cooldown constants in the packed 0822 table;
+which shipped maps carry `nav3` (the CPU spec's stack selector);
+infect/treasure collider deltas per map (counts and hashes published,
+full alternate sets not dumped); a handful of map-data tail fields
+(zips `ha`/`hb`, pads elements 3–4, mover periods).

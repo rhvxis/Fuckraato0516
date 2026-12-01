@@ -37,15 +37,26 @@ Keys: `cfg`, `hub`, `map`, `o`, `t`. Inside `cfg`:
 2,441 frames over 302.6 s ≈ **8.1 frames/s**. Every frame:
 
 ```
-[0x03] [record × N] [trailing byte: 0 in 2,425/2,441 frames]
-record (12 bytes): slot u8 | x i16 LE | y i16 LE | z i16 LE | yaw i16 LE | 3 zero bytes
+[kind u8 = 0x03] [count u8] [record × count]
+record (12 bytes): slot u8 | x i16 LE | y i16 LE | z i16 LE |
+                   yaw u8 (full turn / 255) | anim u8 |
+                   vx i8 (÷10, clamped ±127) | vz i8 (÷10) |
+                   flags u8 (bit0 airborne, bit1 rescue-hold)
 ```
 
 Coordinates are int16 ÷ 400, exactly as statically decoded. The field
-order was verified empirically: reading the second int16 as Y puts
-3,041/3,041 records inside a plausible height band; any other assignment
-fails. Record tails in this match were a yaw value plus three zero bytes.
-Slots: 0 = probe (hunter), 1 = host (hunter), 2 = CPU runner.
+order was verified empirically against the capture: reading the second
+int16 as Y puts 3,041/3,041 records inside a plausible height band; any
+other assignment fails. Slots: 0 = probe (hunter), 1 = host (hunter),
+2 = CPU runner.
+
+*Correction (same day, from the send-side spec in spec-netcode.md): an
+earlier reading of this section described a "trailing byte" and a yaw
+i16. The byte after the last record is that record's flags byte — the
+frame is exactly `[kind][count][records]` — and yaw/anim/velocity/flags
+occupy the record's last four bytes as shown above. The capture's
+"mostly 0" trailing values were flags=0 (grounded, not rescue-holding),
+with 16 frames carrying flags=1.*
 
 This confirms the static model end-to-end: a peer with no P2P link is
 served the same binary position stream over RTDB at ~8 Hz.
