@@ -1,0 +1,23 @@
+{
+    'id':'coin','grp':'coins','n':'コインガチャ','sub':'安く引けるR・SRのガチャ。10連でSR1体確定','cur':'coins','c1':300,'c10':3000,'tk':'g','rates':{
+      'SR':15,'R':85
+    },'pool':'all','g10':'SR','ac':'#3fb6ff','ac2':'#8a5cff','bg':'linear-gradient(120deg,#0b2a6a,#1667d8 50%,#2fe0ff)','feat':[['ren','night'],['miko','sakura'],['ren','snow']]
+  }
+
+{
+    'id':'rare','grp':'gems','n':'レアダイヤガチャ','sub':'SR・SSRのスキンとアクセサリーだけ！10連でSSR1体確定','cur':'gems','c1':30,'c10':300,'tk':'d','rates':{
+      'SSR':12,'SR':88
+    },'pool':'rare','g10':'SSR','ac':'#c45cff','ac2':'#ff4fb0','bg':'linear-gradient(120deg,#2a0a4a,#7a1fd0 45%,#ff4fb0)','feat':[['miko','gold'],['acc','crown'],['ren','gold']]
+  }
+
+{
+    'id':'vtg','grp':'paid','n':'プレミアムバーチャルガチャ','sub':'12月限定！アニメ調の新キャラ ノエル・ルミナ・クロ ピックアップ（プレミアムガチャチケットも使えます）','cur':'paid','c1':300,'c10':3000,'tk':'p','rates':{
+      'SSR':12,'SR':38,'R':50
+    },'pool':'vt','pu':x.map(LY=>'chr:'+LY),'puR':6,'g10':'SR','ceil':30,'ceilPu':true,'prem':true,'from':d.from,'to':d.to,'ac':'#7ad8ff','ac2':'#ff7ac0','bg':'linear-gradient(120deg,#120a3a,#3a2a9a 40%,#c45cff 70%,#ff8ac8)','feat':[['v_lumina','default'],['v_noel','default'],['v_kuro','default']]
+  }
+
+{
+    'id':'prem','grp':'paid','n':'プレミアムガチャ','sub':'有償コイン限定。SSR 12%！10連でSR以上1体確定','cur':'paid','c1':300,'c10':3000,'tk':'p','rates':{
+      'SSR':12,'SR':38,'R':50
+    },'pool':'all','g10':'SR','ceil':30,'prem':true,'ac':'#ffd23f','ac2':'#ff8a2a','bg':'linear-gradient(120deg,#140f08,#3a2a10 45%,#c88a00)','feat':[['ren','gold'],['acc','wings'],['miko','gold']]
+  }

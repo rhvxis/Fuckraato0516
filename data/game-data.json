@@ -1,0 +1,1840 @@
+{
+ "meta": {
+  "title": "ネオンエスケープ！ NEON ESCAPE",
+  "url": "https://neon-escape.pages.dev/",
+  "build": "1.0.1+202612010409",
+  "built_at": "2026-12-01T04:09:21Z",
+  "engine": "custom WebGL (no Three.js)",
+  "ui": "React",
+  "backend": "Firebase 10.12.2 (Auth + RTDB asia-southeast1 + App Check)",
+  "multiplayer": "WebRTC P2P, Firebase relay fallback, TURN unset"
+ },
+ "key_bindings": [
+  {
+   "action": "up",
+   "label": "前に進む",
+   "key": "KeyW"
+  },
+  {
+   "action": "down",
+   "label": "後ろに下がる",
+   "key": "KeyS"
+  },
+  {
+   "action": "left",
+   "label": "左に進む",
+   "key": "KeyA"
+  },
+  {
+   "action": "right",
+   "label": "右に進む",
+   "key": "KeyD"
+  },
+  {
+   "action": "walk",
+   "label": "歩く（押している間）",
+   "key": "ShiftLeft"
+  },
+  {
+   "action": "skill",
+   "label": "役職スキル（感染鬼ごっこ）",
+   "key": "KeyR"
+  }
+ ],
+ "physics": {
+  "gravity_default": 24,
+  "jump_velocity_runner": 8.2,
+  "jump_velocity_hunter": 10.5,
+  "double_jump": {
+   "max_jumps": 2,
+   "velocity_factor": 0.92,
+   "hunter_velocity": 9.5
+  },
+  "spring_item_boost": {
+   "ground": 1.45,
+   "air": 1.3
+  },
+  "entity_height": {
+   "hunter": 1.9,
+   "runner": 1.5
+  },
+  "speed_animation_normalizer": 7,
+  "boost_item_speed_factor": 1.3,
+  "cpu_difficulty_speed_factor": {
+   "0": 0.9,
+   "1": 0.95,
+   "2": 1.0
+  },
+  "cpu_difficulty_easy_extra_factor": 0.95,
+  "treasure_heavy_warning_threshold": 0.62,
+  "notes": "No stamina system exists (sprint is free; Shift = walk). Carrying treasure slows the runner; heavier treasure = slower. Hunter has a dash (KeyF)."
+ },
+ "match_defaults": {
+  "time_seconds": 300,
+  "hunters": 2,
+  "runners": 6,
+  "difficulty": 1
+ },
+ "modes": [
+  "neon-escape (escape)",
+  "infection tag",
+  "treasure hunt",
+  "custom match",
+  "solo"
+ ],
+ "maps": [
+  "edo",
+  "school",
+  "abandoned hospital",
+  "abandoned school",
+  "abandoned office",
+  "pyramid",
+  "shopping mall",
+  "candy",
+  "tokyo",
+  "town",
+  "park (16 bgm variants)"
+ ],
+ "seasons": [
+  {
+   "key": "b",
+   "name": "シーズンβ",
+   "start": "2026-11-18T00:00:00+09:00",
+   "end": "2026-11-30T23:59:59+09:00"
+  },
+  {
+   "key": "1",
+   "name": "シーズン1",
+   "start": "2026-12-01T00:00:00+09:00",
+   "end": "2027-01-31T23:59:00+09:00"
+  }
+ ],
+ "characters": [
+  {
+   "id": "neo",
+   "color": "#2a6a8a"
+  },
+  {
+   "id": "lulu",
+   "color": "#c85a9a"
+  },
+  {
+   "id": "garud",
+   "color": "#7a6a4a"
+  },
+  {
+   "id": "zero",
+   "color": "#5a5a7a"
+  },
+  {
+   "id": "kon",
+   "color": "#c8783a"
+  },
+  {
+   "id": "mint",
+   "color": "#4a7ac8"
+  },
+  {
+   "id": "noir",
+   "color": "#6a2a5a"
+  },
+  {
+   "id": "sora",
+   "color": "#4a8a4a"
+  },
+  {
+   "id": "sera",
+   "color": "#c8a84a"
+  },
+  {
+   "id": "kagura",
+   "color": "#b04050"
+  },
+  {
+   "id": "volt",
+   "color": "#3a4a8a"
+  },
+  {
+   "id": "mimi",
+   "color": "#6a5aa8"
+  },
+  {
+   "id": "luna",
+   "color": "#3a3a8a"
+  },
+  {
+   "id": "blaze",
+   "color": "#a03a2a"
+  },
+  {
+   "id": "marin",
+   "color": "#3a8ac8"
+  },
+  {
+   "id": "hayate",
+   "color": "#3a3a5a"
+  },
+  {
+   "id": "pico",
+   "color": "#3a6a8a"
+  },
+  {
+   "id": "lilith",
+   "color": "#5a2a6a"
+  },
+  {
+   "id": "stella",
+   "color": "#8a6ac8"
+  },
+  {
+   "id": "gale",
+   "color": "#2a7a6a"
+  },
+  {
+   "id": "yuki",
+   "color": "#5a9ad8"
+  },
+  {
+   "id": "arcelia",
+   "color": "#5a3ac8"
+  },
+  {
+   "id": "tia",
+   "color": "#7a5ac8"
+  },
+  {
+   "id": "crow",
+   "color": "#3a3a4a"
+  },
+  {
+   "id": "haku",
+   "color": "#5a8aa8"
+  },
+  {
+   "id": "eclipse",
+   "color": "#2a2a6a"
+  },
+  {
+   "id": "toki",
+   "color": "#5a7aa8"
+  },
+  {
+   "id": "kousha",
+   "color": "#8a5a33"
+  },
+  {
+   "id": "raato",
+   "color": "#2a5aa8"
+  },
+  {
+   "id": "ruki",
+   "color": "#2a7ac8"
+  },
+  {
+   "id": "hashatchi",
+   "color": "#b8283a"
+  },
+  {
+   "id": "kamoni",
+   "color": "#3a9a5a"
+  },
+  {
+   "id": "suzu",
+   "color": "#e85a9a"
+  },
+  {
+   "id": "roselia",
+   "color": "#7a1a3a"
+  }
+ ],
+ "items": [
+  {
+   "id": "?118",
+   "name": "なし",
+   "rarity": "N"
+  },
+  {
+   "id": "?119",
+   "name": "なし",
+   "rarity": "N"
+  },
+  {
+   "id": "?120",
+   "name": "特殊エモート「ホバーボード」",
+   "rarity": "SSR"
+  },
+  {
+   "id": "?121",
+   "name": "特殊エモート「ミニドラゴン」",
+   "rarity": "SSR"
+  },
+  {
+   "id": "?122",
+   "name": "デイリー無料ジェム ×10",
+   "rarity": "N"
+  },
+  {
+   "id": "acyan",
+   "name": "ネオンリング",
+   "rarity": "SR"
+  },
+  {
+   "id": "agold",
+   "name": "ゴールドジャイロ",
+   "rarity": "SSR"
+  },
+  {
+   "id": "angel",
+   "name": "エンジェルウイング",
+   "rarity": "SSR"
+  },
+  {
+   "id": "antenna",
+   "name": "ネオンアンテナ",
+   "rarity": "SR"
+  },
+  {
+   "id": "aprism",
+   "name": "プリズムリング",
+   "rarity": "SSR"
+  },
+  {
+   "id": "aurora",
+   "name": "オーロラ",
+   "rarity": "SSR"
+  },
+  {
+   "id": "autumn",
+   "name": "オータム",
+   "rarity": "R"
+  },
+  {
+   "id": "aviolet",
+   "name": "バイオレットジャイロ",
+   "rarity": "SR"
+  },
+  {
+   "id": "bag",
+   "name": "ミニリュック",
+   "rarity": "R"
+  },
+  {
+   "id": "balloon",
+   "name": "ハートバルーン",
+   "rarity": "R"
+  },
+  {
+   "id": "beret",
+   "name": "ベレー帽",
+   "rarity": "R"
+  },
+  {
+   "id": "berry",
+   "name": "ベリーボット",
+   "rarity": "SR"
+  },
+  {
+   "id": "betaflag",
+   "name": "βテスターフラッグ",
+   "rarity": "SSR"
+  },
+  {
+   "id": "bird",
+   "name": "ネオンバード",
+   "rarity": "R"
+  },
+  {
+   "id": "board",
+   "name": "スケボー",
+   "rarity": "R"
+  },
+  {
+   "id": "bpangel",
+   "name": "エンジェルボット",
+   "rarity": "SR"
+  },
+  {
+   "id": "bpblaze",
+   "name": "ブレイズ",
+   "rarity": "SR"
+  },
+  {
+   "id": "bpbot",
+   "name": "パスボット",
+   "rarity": "SR"
+  },
+  {
+   "id": "bpcamo",
+   "name": "パス・カモ",
+   "rarity": "R"
+  },
+  {
+   "id": "bpchick",
+   "name": "パスチック",
+   "rarity": "R"
+  },
+  {
+   "id": "bpcomet",
+   "name": "コメットボット",
+   "rarity": "SR"
+  },
+  {
+   "id": "bpdrago",
+   "name": "パスドラゴ",
+   "rarity": "SSR"
+  },
+  {
+   "id": "bpears",
+   "name": "メカミミ",
+   "rarity": "SR"
+  },
+  {
+   "id": "bpflag",
+   "name": "パスフラッグ",
+   "rarity": "SR"
+  },
+  {
+   "id": "bpfox",
+   "name": "パスフォックス",
+   "rarity": "R"
+  },
+  {
+   "id": "bpidol",
+   "name": "パス・アイドル",
+   "rarity": "SR"
+  },
+  {
+   "id": "bpking",
+   "name": "キングパス",
+   "rarity": "SSR"
+  },
+  {
+   "id": "bplegend",
+   "name": "レジェンドパス",
+   "rarity": "SR"
+  },
+  {
+   "id": "bplime",
+   "name": "ライムスプラッシュ",
+   "rarity": "R"
+  },
+  {
+   "id": "bpnavy",
+   "name": "ネイビーパス",
+   "rarity": "R"
+  },
+  {
+   "id": "bpqueen",
+   "name": "クイーンパス",
+   "rarity": "SSR"
+  },
+  {
+   "id": "bpsamu",
+   "name": "サムライパス",
+   "rarity": "SR"
+  },
+  {
+   "id": "bpsnow",
+   "name": "スノーパス",
+   "rarity": "SR"
+  },
+  {
+   "id": "bpsport",
+   "name": "パス・スポーティ",
+   "rarity": "R"
+  },
+  {
+   "id": "bpstar",
+   "name": "スターパス",
+   "rarity": "SSR"
+  },
+  {
+   "id": "bpwing",
+   "name": "パスウイング",
+   "rarity": "SSR"
+  },
+  {
+   "id": "bunny",
+   "name": "うさみみ",
+   "rarity": "R"
+  },
+  {
+   "id": "cap",
+   "name": "ストリートキャップ",
+   "rarity": "R"
+  },
+  {
+   "id": "cape",
+   "name": "ヒーローマント",
+   "rarity": "SR"
+  },
+  {
+   "id": "cat",
+   "name": "ネコミミ",
+   "rarity": "R"
+  },
+  {
+   "id": "ccyan",
+   "name": "キューブライズ・シアン",
+   "rarity": "SR"
+  },
+  {
+   "id": "cgold",
+   "name": "キューブライズ・ゴールド",
+   "rarity": "SSR"
+  },
+  {
+   "id": "clime",
+   "name": "キューブライズ・ライム",
+   "rarity": "SR"
+  },
+  {
+   "id": "cmix",
+   "name": "カラフルキューブ",
+   "rarity": "SSR"
+  },
+  {
+   "id": "cpink",
+   "name": "キューブライズ・ピンク",
+   "rarity": "SR"
+  },
+  {
+   "id": "crest",
+   "name": "グランドクレスト",
+   "rarity": "SSR"
+  },
+  {
+   "id": "crimson",
+   "name": "クリムゾン",
+   "rarity": "SR"
+  },
+  {
+   "id": "crown",
+   "name": "ゴールドクラウン",
+   "rarity": "SSR"
+  },
+  {
+   "id": "cviolet",
+   "name": "キューブライズ・バイオレット",
+   "rarity": "SR"
+  },
+  {
+   "id": "cyber",
+   "name": "サイバーパンク",
+   "rarity": "SR"
+  },
+  {
+   "id": "default",
+   "name": "スタンダード",
+   "rarity": "N"
+  },
+  {
+   "id": "desert",
+   "name": "デザート",
+   "rarity": "R"
+  },
+  {
+   "id": "devil",
+   "name": "デビルウイング",
+   "rarity": "SSR"
+  },
+  {
+   "id": "dragon",
+   "name": "ドラゴンウイング",
+   "rarity": "SSR"
+  },
+  {
+   "id": "fcyber",
+   "name": "サイバーフルセット",
+   "rarity": "SSR"
+  },
+  {
+   "id": "fglitch",
+   "name": "グリッチステップ",
+   "rarity": "SR"
+  },
+  {
+   "id": "fish",
+   "name": "ネオンフィッシュ",
+   "rarity": "SR"
+  },
+  {
+   "id": "forest",
+   "name": "フォレスト",
+   "rarity": "R"
+  },
+  {
+   "id": "fox",
+   "name": "キツネミミ",
+   "rarity": "SR"
+  },
+  {
+   "id": "fspark",
+   "name": "スパークステップ",
+   "rarity": "R"
+  },
+  {
+   "id": "galaxy",
+   "name": "ギャラクシー",
+   "rarity": "SSR"
+  },
+  {
+   "id": "ghost",
+   "name": "ゴースト",
+   "rarity": "R"
+  },
+  {
+   "id": "gold",
+   "name": "ゴールドボット",
+   "rarity": "SSR"
+  },
+  {
+   "id": "guitar",
+   "name": "ネオンギター",
+   "rarity": "SR"
+  },
+  {
+   "id": "halo",
+   "name": "ネオンハロー",
+   "rarity": "SR"
+  },
+  {
+   "id": "hcyan",
+   "name": "サイバーサークル",
+   "rarity": "SSR"
+  },
+  {
+   "id": "hgold",
+   "name": "サイバーサークル・ゴールド",
+   "rarity": "SR"
+  },
+  {
+   "id": "horns",
+   "name": "デビルホーン",
+   "rarity": "SR"
+  },
+  {
+   "id": "hpink",
+   "name": "サイバーサークル・マゼンタ",
+   "rarity": "SR"
+  },
+  {
+   "id": "ice",
+   "name": "アイスブレード",
+   "rarity": "SR"
+  },
+  {
+   "id": "jelly",
+   "name": "クラゲドローン",
+   "rarity": "SR"
+  },
+  {
+   "id": "jetwing",
+   "name": "ジェットウイング",
+   "rarity": "SR"
+  },
+  {
+   "id": "katana",
+   "name": "ネオン刀",
+   "rarity": "SR"
+  },
+  {
+   "id": "latte",
+   "name": "カフェラテ",
+   "rarity": "R"
+  },
+  {
+   "id": "laurel",
+   "name": "ゴールドローレル",
+   "rarity": "SR"
+  },
+  {
+   "id": "lemon",
+   "name": "レモンソーダ",
+   "rarity": "R"
+  },
+  {
+   "id": "marine",
+   "name": "マリン",
+   "rarity": "R"
+  },
+  {
+   "id": "matcha",
+   "name": "抹茶ラテ",
+   "rarity": "R"
+  },
+  {
+   "id": "midnight",
+   "name": "ミッドナイト",
+   "rarity": "SR"
+  },
+  {
+   "id": "mint",
+   "name": "ミントボット",
+   "rarity": "SR"
+  },
+  {
+   "id": "mono",
+   "name": "モノクローム",
+   "rarity": "R"
+  },
+  {
+   "id": "neonpk",
+   "name": "ネオンピンク",
+   "rarity": "SR"
+  },
+  {
+   "id": "night",
+   "name": "ナイトパープル",
+   "rarity": "SR"
+  },
+  {
+   "id": "none",
+   "name": "なし",
+   "rarity": "N"
+  },
+  {
+   "id": "ocean",
+   "name": "オーシャンブルー",
+   "rarity": "R"
+  },
+  {
+   "id": "orbit",
+   "name": "オービットリング",
+   "rarity": "SSR"
+  },
+  {
+   "id": "pack",
+   "name": "ジェットパック",
+   "rarity": "SR"
+  },
+  {
+   "id": "peach",
+   "name": "ピーチ",
+   "rarity": "R"
+  },
+  {
+   "id": "phones",
+   "name": "ネオンヘッドホン",
+   "rarity": "SR"
+  },
+  {
+   "id": "proto",
+   "name": "プロトタイプ・ホロ",
+   "rarity": "SSR"
+  },
+  {
+   "id": "puppy",
+   "name": "ドッグボット",
+   "rarity": "SR"
+  },
+  {
+   "id": "rabbit",
+   "name": "ラビット",
+   "rarity": "SSR"
+  },
+  {
+   "id": "red",
+   "name": "サイバーレッド",
+   "rarity": "R"
+  },
+  {
+   "id": "ribbon",
+   "name": "ビッグリボン",
+   "rarity": "R"
+  },
+  {
+   "id": "rose",
+   "name": "ローズクォーツ",
+   "rarity": "SR"
+  },
+  {
+   "id": "royal",
+   "name": "ロイヤル",
+   "rarity": "SSR"
+  },
+  {
+   "id": "sakura",
+   "name": "サクラ",
+   "rarity": "R"
+  },
+  {
+   "id": "scyan",
+   "name": "ホロスキャン",
+   "rarity": "SSR"
+  },
+  {
+   "id": "shades",
+   "name": "ネオングラス",
+   "rarity": "R"
+  },
+  {
+   "id": "shiba",
+   "name": "しばいぬ",
+   "rarity": "SSR"
+  },
+  {
+   "id": "sky",
+   "name": "スカイドローン",
+   "rarity": "R"
+  },
+  {
+   "id": "slime",
+   "name": "ネオンスライム",
+   "rarity": "R"
+  },
+  {
+   "id": "snow",
+   "name": "スノーライン",
+   "rarity": "R"
+  },
+  {
+   "id": "sred",
+   "name": "ホロスキャン・レッド",
+   "rarity": "SR"
+  },
+  {
+   "id": "star",
+   "name": "スタークリスタル",
+   "rarity": "SSR"
+  },
+  {
+   "id": "starclip",
+   "name": "スターヘアピン",
+   "rarity": "SR"
+  },
+  {
+   "id": "sunset",
+   "name": "サンセット",
+   "rarity": "R"
+  },
+  {
+   "id": "tail",
+   "name": "キツネしっぽ",
+   "rarity": "R"
+  },
+  {
+   "id": "tbolt",
+   "name": "ライトニング",
+   "rarity": "SSR"
+  },
+  {
+   "id": "tdata",
+   "name": "データストリーム",
+   "rarity": "SR"
+  },
+  {
+   "id": "tiara",
+   "name": "クリスタルティアラ",
+   "rarity": "SSR"
+  },
+  {
+   "id": "tline",
+   "name": "ネオンライン",
+   "rarity": "SR"
+  },
+  {
+   "id": "toxic",
+   "name": "トキシック",
+   "rarity": "SR"
+  },
+  {
+   "id": "twing",
+   "name": "ツインリボン",
+   "rarity": "SR"
+  },
+  {
+   "id": "ufo",
+   "name": "ミニUFO",
+   "rarity": "SR"
+  },
+  {
+   "id": "visor",
+   "name": "サイバーバイザー",
+   "rarity": "SR"
+  },
+  {
+   "id": "wings",
+   "name": "ネオンウイング",
+   "rarity": "SSR"
+  },
+  {
+   "id": "witch",
+   "name": "ウィッチハット",
+   "rarity": "SR"
+  }
+ ],
+ "gacha_defs_raw": "{\n    'id':'coin','grp':'coins','n':'コインガチャ','sub':'安く引けるR・SRのガチャ。10連でSR1体確定','cur':'coins','c1':300,'c10':3000,'tk':'g','rates':{\n      'SR':15,'R':85\n    },'pool':'all','g10':'SR','ac':'#3fb6ff','ac2':'#8a5cff','bg':'linear-gradient(120deg,#0b2a6a,#1667d8 50%,#2fe0ff)','feat':[['ren','night'],['miko','sakura'],['ren','snow']]\n  }\n\n{\n    'id':'rare','grp':'gems','n':'レアダイヤガチャ','sub':'SR・SSRのスキンとアクセサリーだけ！10連でSSR1体確定','cur':'gems','c1':30,'c10':300,'tk':'d','rates':{\n      'SSR':12,'SR':88\n    },'pool':'rare','g10':'SSR','ac':'#c45cff','ac2':'#ff4fb0','bg':'linear-gradient(120deg,#2a0a4a,#7a1fd0 45%,#ff4fb0)','feat':[['miko','gold'],['acc','crown'],['ren','gold']]\n  }\n\n{\n    'id':'vtg','grp':'paid','n':'プレミアムバーチャルガチャ','sub':'12月限定！アニメ調の新キャラ ノエル・ルミナ・クロ ピックアップ（プレミアムガチャチケットも使えます）','cur':'paid','c1':300,'c10':3000,'tk':'p','rates':{\n      'SSR':12,'SR':38,'R':50\n    },'pool':'vt','pu':x.map(LY=>'chr:'+LY),'puR':6,'g10':'SR','ceil':30,'ceilPu':true,'prem':true,'from':d.from,'to':d.to,'ac':'#7ad8ff','ac2':'#ff7ac0','bg':'linear-gradient(120deg,#120a3a,#3a2a9a 40%,#c45cff 70%,#ff8ac8)','feat':[['v_lumina','default'],['v_noel','default'],['v_kuro','default']]\n  }\n\n{\n    'id':'prem','grp':'paid','n':'プレミアムガチャ','sub':'有償コイン限定。SSR 12%！10連でSR以上1体確定','cur':'paid','c1':300,'c10':3000,'tk':'p','rates':{\n      'SSR':12,'SR':38,'R':50\n    },'pool':'all','g10':'SR','ceil':30,'prem':true,'ac':'#ffd23f','ac2':'#ff8a2a','bg':'linear-gradient(120deg,#140f08,#3a2a10 45%,#c88a00)','feat':[['ren','gold'],['acc','wings'],['miko','gold']]\n  }",
+ "economy": {
+  "currencies": [
+   "coins (free)",
+   "coins (paid, expire 180 days)",
+   "gems",
+   "login points"
+  ],
+  "gacha": {
+   "free_coin": {
+    "price": 500,
+    "rates": {
+     "SSR": 3,
+     "SR": 17,
+     "R": 80
+    },
+    "pity_ssr": 50,
+    "ten_pull_guarantee": "SR+"
+   },
+   "coin": {
+    "price": 300,
+    "rates": {
+     "SR": 15,
+     "R": 85
+    }
+   },
+   "rare_diamond": {
+    "price_gems": 30,
+    "rates": {
+     "SSR": 12,
+     "SR": 88
+    },
+    "ten_pull_guarantee": "SSR"
+   },
+   "premium": {
+    "price_paid": 300,
+    "rates": {
+     "SSR": 12
+    },
+    "pity_ssr": 30,
+    "note": "paid coins only"
+   },
+   "duplicate_convert_gems": {
+    "R": 10,
+    "SR": 25,
+    "SSR": 50
+   }
+  },
+  "battle_pass": {
+   "price": "paid coins only",
+   "levels": 50
+  },
+  "invite_campaign": {
+   "reward_each_side": {
+    "coins": 1000,
+    "gems": 50,
+    "gacha_tickets": 10
+   },
+   "code_window_hours": 24,
+   "inviter_cap": 50
+  },
+  "early_registration": {
+   "deadline": "2026-12-07T23:59:59+09:00",
+   "reward": {
+    "coins": 5000,
+    "gems": 300,
+    "premium_tickets": 5
+   }
+  },
+  "ranking_prizes": {
+   "1": {
+    "gems": 100,
+    "premium_tickets": 10
+   },
+   "2": {
+    "gems": 50,
+    "premium_tickets": 5
+   },
+   "3": {
+    "gems": 10,
+    "premium_tickets": 1
+   },
+   "4": {
+    "gems": 5,
+    "coins": 1000
+   },
+   "5": {
+    "gems": 1,
+    "coins": 500
+   }
+  },
+  "login_point_exchange": {
+   "gacha_ticket": 5,
+   "diamond_ticket": 14,
+   "premium_ticket": 30,
+   "bgm_track": 5
+  }
+ },
+ "rtdb_roots": [
+  "admins",
+  "backups",
+  "bans",
+  "blocks",
+  "codes",
+  "devBans",
+  "devs",
+  "ent",
+  "friends",
+  "gifts",
+  "inqs",
+  "inquiries",
+  "invites",
+  "limits",
+  "lobby",
+  "news",
+  "newsImg",
+  "players",
+  "pub",
+  "pushsubs",
+  "rank",
+  "redeem",
+  "ribs",
+  "rooms",
+  "secret",
+  "seen",
+  "sess",
+  "sig",
+  "status",
+  "users",
+  "wallet"
+ ],
+ "localstorage_keys": {
+  "save": "neonEscape.v1",
+  "preview_save": "ne.prev1.save",
+  "tokens": [
+   "ne.token",
+   "ne.uid",
+   "ne.did",
+   "ne.gcid",
+   "ne.gn",
+   "ne.lp",
+   "ne.pcoff",
+   "ne.sa.*",
+   "ne.sp.*",
+   "ne.tos"
+  ]
+ },
+ "admin": {
+  "panel_file": "js/admin-DLZV7EY5.js",
+  "panel_bytes": 42758,
+  "role_path": "admins/<uid>",
+  "hardcoded_seed": {
+   "572834620": "admin"
+  },
+  "owner_bootstrap": "writes {'sys/owner': uid, 'admins/<uid>': 'admin'} when unclaimed"
+ },
+ "preview_mode": {
+  "name": "ne.prev1",
+  "ui_entry": "settings -> 12月1日のプレビュー",
+  "date_anchor": "2026-12-01T00:00:05+09:00",
+  "mechanism": "global Date replaced by subclass; save copied with sea=b and _prevSim=1"
+ },
+ "config_leftovers": {
+  "NE_TURN_URL": "",
+  "NE_AUDIO": false,
+  "worker_default": "https://dotrush-battle.keeikea3pro.workers.dev",
+  "sister_sites": [
+   "dot-rush.pages.dev",
+   "dotopia.pages.dev"
+  ],
+  "discord_invite": "discord.gg/GhpbRxnGtg",
+  "localhost_leftover": "http://127.0.0.1"
+ },
+ "offsets": [
+  {
+   "file": "chunk-AMMPKXSL.js",
+   "offset": 0,
+   "offset_hex": "0x0",
+   "kind": "engine-class",
+   "match": "var X=class{"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 1349,
+   "offset_hex": "0x545",
+   "kind": "char-roster",
+   "match": "var M0=["
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 33752,
+   "offset_hex": "0x83d8",
+   "kind": "worker-url",
+   "match": "dotrush-battle.keeikea3pro.workers.dev"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 103038,
+   "offset_hex": "0x1927e",
+   "kind": "rtdb-root",
+   "match": "'wallet/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 137276,
+   "offset_hex": "0x2183c",
+   "kind": "build-version",
+   "match": "'1.0.1+202612010409'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 137300,
+   "offset_hex": "0x21854",
+   "kind": "seed-const",
+   "match": "0x2f2c9deda9"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 137319,
+   "offset_hex": "0x21867",
+   "kind": "admin-seed",
+   "match": "572834620"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 144541,
+   "offset_hex": "0x2349d",
+   "kind": "localhost-leftover",
+   "match": "127.0.0.1"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 144625,
+   "offset_hex": "0x234f1",
+   "kind": "localhost-leftover",
+   "match": "127.0.0.1"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 148833,
+   "offset_hex": "0x24561",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 149827,
+   "offset_hex": "0x24943",
+   "kind": "rtdb-root",
+   "match": "'admins/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 149881,
+   "offset_hex": "0x24979",
+   "kind": "rtdb-root",
+   "match": "'bans/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 149933,
+   "offset_hex": "0x249ad",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 149994,
+   "offset_hex": "0x249ea",
+   "kind": "rtdb-root",
+   "match": "'devBans/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 151092,
+   "offset_hex": "0x24e34",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 151360,
+   "offset_hex": "0x24f40",
+   "kind": "owner-bootstrap",
+   "match": "sys/owner"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 151918,
+   "offset_hex": "0x2516e",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 152095,
+   "offset_hex": "0x2521f",
+   "kind": "rtdb-root",
+   "match": "'codes/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 152197,
+   "offset_hex": "0x25285",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 156587,
+   "offset_hex": "0x263ab",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 157468,
+   "offset_hex": "0x2671c",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 157628,
+   "offset_hex": "0x267bc",
+   "kind": "rtdb-root",
+   "match": "'admins/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 158037,
+   "offset_hex": "0x26955",
+   "kind": "rtdb-root",
+   "match": "'bans/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 158186,
+   "offset_hex": "0x269ea",
+   "kind": "rtdb-root",
+   "match": "'devBans/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 160556,
+   "offset_hex": "0x2732c",
+   "kind": "rtdb-root",
+   "match": "'sess/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 160610,
+   "offset_hex": "0x27362",
+   "kind": "rtdb-root",
+   "match": "'sess/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 161253,
+   "offset_hex": "0x275e5",
+   "kind": "rtdb-root",
+   "match": "'sess/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 161303,
+   "offset_hex": "0x27617",
+   "kind": "rtdb-root",
+   "match": "'sess/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 161793,
+   "offset_hex": "0x27801",
+   "kind": "rtdb-root",
+   "match": "'sess/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 162126,
+   "offset_hex": "0x2794e",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 164209,
+   "offset_hex": "0x28171",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 164987,
+   "offset_hex": "0x2847b",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 165272,
+   "offset_hex": "0x28598",
+   "kind": "rtdb-root",
+   "match": "'rank/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 166799,
+   "offset_hex": "0x28b8f",
+   "kind": "rtdb-root",
+   "match": "'sess/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 168485,
+   "offset_hex": "0x29225",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 168954,
+   "offset_hex": "0x293fa",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 170217,
+   "offset_hex": "0x298e9",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 171286,
+   "offset_hex": "0x29d16",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 172037,
+   "offset_hex": "0x2a005",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 172483,
+   "offset_hex": "0x2a1c3",
+   "kind": "owner-bootstrap",
+   "match": "sys/owner"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 172969,
+   "offset_hex": "0x2a3a9",
+   "kind": "owner-bootstrap",
+   "match": "sys/owner"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 172993,
+   "offset_hex": "0x2a3c1",
+   "kind": "rtdb-root",
+   "match": "'admins/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 173552,
+   "offset_hex": "0x2a5f0",
+   "kind": "rtdb-root",
+   "match": "'codes/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 173591,
+   "offset_hex": "0x2a617",
+   "kind": "rtdb-root",
+   "match": "'admins/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 173652,
+   "offset_hex": "0x2a654",
+   "kind": "rtdb-root",
+   "match": "'admins/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 176724,
+   "offset_hex": "0x2b254",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 182240,
+   "offset_hex": "0x2c7e0",
+   "kind": "rtdb-root",
+   "match": "'codes/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 191650,
+   "offset_hex": "0x2eca2",
+   "kind": "rtdb-root",
+   "match": "'rooms/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 192455,
+   "offset_hex": "0x2efc7",
+   "kind": "rtdb-root",
+   "match": "'rooms/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 192756,
+   "offset_hex": "0x2f0f4",
+   "kind": "rtdb-root",
+   "match": "'rooms/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 193198,
+   "offset_hex": "0x2f2ae",
+   "kind": "rtdb-root",
+   "match": "'rooms/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 193439,
+   "offset_hex": "0x2f39f",
+   "kind": "rtdb-root",
+   "match": "'rooms/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 194343,
+   "offset_hex": "0x2f727",
+   "kind": "rtdb-root",
+   "match": "'rooms/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 206605,
+   "offset_hex": "0x3270d",
+   "kind": "rtdb-root",
+   "match": "'rooms/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 206643,
+   "offset_hex": "0x32733",
+   "kind": "rtdb-root",
+   "match": "'rooms/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 206694,
+   "offset_hex": "0x32766",
+   "kind": "rtdb-root",
+   "match": "'rooms/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 208310,
+   "offset_hex": "0x32db6",
+   "kind": "rtdb-root",
+   "match": "'rooms/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 223583,
+   "offset_hex": "0x3695f",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 228834,
+   "offset_hex": "0x37de2",
+   "kind": "discord-invite",
+   "match": "discord.gg/GhpbRxnGtg"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 375639,
+   "offset_hex": "0x5bb57",
+   "kind": "rtdb-root",
+   "match": "'gifts/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 375901,
+   "offset_hex": "0x5bc5d",
+   "kind": "rtdb-root",
+   "match": "'gifts/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 376294,
+   "offset_hex": "0x5bde6",
+   "kind": "rtdb-root",
+   "match": "'secret/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 376789,
+   "offset_hex": "0x5bfd5",
+   "kind": "rtdb-root",
+   "match": "'secret/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 377840,
+   "offset_hex": "0x5c3f0",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 380734,
+   "offset_hex": "0x5cf3e",
+   "kind": "rtdb-root",
+   "match": "'gifts/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 380991,
+   "offset_hex": "0x5d03f",
+   "kind": "rtdb-root",
+   "match": "'secret/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 381278,
+   "offset_hex": "0x5d15e",
+   "kind": "rtdb-root",
+   "match": "'secret/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 381791,
+   "offset_hex": "0x5d35f",
+   "kind": "rtdb-root",
+   "match": "'secret/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 381965,
+   "offset_hex": "0x5d40d",
+   "kind": "rtdb-root",
+   "match": "'codes/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 382547,
+   "offset_hex": "0x5d653",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 382586,
+   "offset_hex": "0x5d67a",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 382618,
+   "offset_hex": "0x5d69a",
+   "kind": "rtdb-root",
+   "match": "'bans/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 382649,
+   "offset_hex": "0x5d6b9",
+   "kind": "rtdb-root",
+   "match": "'admins/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 383367,
+   "offset_hex": "0x5d987",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 383400,
+   "offset_hex": "0x5d9a8",
+   "kind": "rtdb-root",
+   "match": "'users/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 383694,
+   "offset_hex": "0x5dace",
+   "kind": "rtdb-root",
+   "match": "'rank/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 384646,
+   "offset_hex": "0x5de86",
+   "kind": "rtdb-root",
+   "match": "'bans/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 384819,
+   "offset_hex": "0x5df33",
+   "kind": "rtdb-root",
+   "match": "'devBans/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 384997,
+   "offset_hex": "0x5dfe5",
+   "kind": "rtdb-root",
+   "match": "'bans/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 385100,
+   "offset_hex": "0x5e04c",
+   "kind": "rtdb-root",
+   "match": "'devBans/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 385329,
+   "offset_hex": "0x5e131",
+   "kind": "rtdb-root",
+   "match": "'devBans/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 385477,
+   "offset_hex": "0x5e1c5",
+   "kind": "rtdb-root",
+   "match": "'devBans/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 385985,
+   "offset_hex": "0x5e3c1",
+   "kind": "rtdb-root",
+   "match": "'rank/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 388609,
+   "offset_hex": "0x5ee01",
+   "kind": "rtdb-root",
+   "match": "'admins/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 388669,
+   "offset_hex": "0x5ee3d",
+   "kind": "rtdb-root",
+   "match": "'admins/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 389373,
+   "offset_hex": "0x5f0fd",
+   "kind": "rtdb-root",
+   "match": "'gifts/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 479901,
+   "offset_hex": "0x7529d",
+   "kind": "gacha-rates",
+   "match": "'rates':{"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 480286,
+   "offset_hex": "0x7541e",
+   "kind": "gacha-rates",
+   "match": "'rates':{"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 480771,
+   "offset_hex": "0x75603",
+   "kind": "gacha-rates",
+   "match": "'rates':{"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 481297,
+   "offset_hex": "0x75811",
+   "kind": "gacha-rates",
+   "match": "'rates':{"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 1250370,
+   "offset_hex": "0x131442",
+   "kind": "rtdb-root",
+   "match": "'rooms/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 1250707,
+   "offset_hex": "0x131593",
+   "kind": "rtdb-root",
+   "match": "'rooms/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 1250867,
+   "offset_hex": "0x131633",
+   "kind": "rtdb-root",
+   "match": "'rooms/'"
+  },
+  {
+   "file": "chunk-MHM54P6O.js",
+   "offset": 1251164,
+   "offset_hex": "0x13175c",
+   "kind": "rtdb-root",
+   "match": "'rooms/'"
+  },
+  {
+   "file": "chunk-TNPEA43H.js",
+   "offset": 198,
+   "offset_hex": "0xc6",
+   "kind": "preview-key",
+   "match": "'ne.prev1.save'"
+  },
+  {
+   "file": "chunk-TNPEA43H.js",
+   "offset": 217,
+   "offset_hex": "0xd9",
+   "kind": "preview-key",
+   "match": "'ne.prev1'"
+  },
+  {
+   "file": "chunk-TNPEA43H.js",
+   "offset": 231,
+   "offset_hex": "0xe7",
+   "kind": "preview-anchor",
+   "match": "Date['parse']('2026-12-01T00:00:05+09:00')"
+  },
+  {
+   "file": "chunk-TNPEA43H.js",
+   "offset": 712,
+   "offset_hex": "0x2c8",
+   "kind": "preview-flag",
+   "match": "NE_PREVIEW"
+  },
+  {
+   "file": "chunk-TNPEA43H.js",
+   "offset": 1800,
+   "offset_hex": "0x708",
+   "kind": "save-key",
+   "match": "'neonEscape.v1'"
+  },
+  {
+   "file": "chunk-TNPEA43H.js",
+   "offset": 1869,
+   "offset_hex": "0x74d",
+   "kind": "season-table",
+   "match": "'シーズンβ'"
+  },
+  {
+   "file": "config.js",
+   "offset": 281,
+   "offset_hex": "0x119",
+   "kind": "config-flag",
+   "match": "NE_FIREBASE"
+  },
+  {
+   "file": "config.js",
+   "offset": 866,
+   "offset_hex": "0x362",
+   "kind": "config-flag",
+   "match": "NE_TURN_URL"
+  },
+  {
+   "file": "config.js",
+   "offset": 1070,
+   "offset_hex": "0x42e",
+   "kind": "config-flag",
+   "match": "NE_APPCHECK"
+  },
+  {
+   "file": "config.js",
+   "offset": 1279,
+   "offset_hex": "0x4ff",
+   "kind": "config-flag",
+   "match": "NE_AUDIO"
+  },
+  {
+   "file": "config.js",
+   "offset": 1304,
+   "offset_hex": "0x518",
+   "kind": "config-flag",
+   "match": "NE_GOOGLE_CLIENT_ID"
+  },
+  {
+   "file": "index.html",
+   "offset": 881,
+   "offset_hex": "0x371",
+   "kind": "firebase-sdk",
+   "match": "firebasejs/10.12.2"
+  },
+  {
+   "file": "index.html",
+   "offset": 985,
+   "offset_hex": "0x3d9",
+   "kind": "firebase-sdk",
+   "match": "firebasejs/10.12.2"
+  },
+  {
+   "file": "index.html",
+   "offset": 1090,
+   "offset_hex": "0x442",
+   "kind": "firebase-sdk",
+   "match": "firebasejs/10.12.2"
+  },
+  {
+   "file": "index.html",
+   "offset": 629897,
+   "offset_hex": "0x99c89",
+   "kind": "lazy-chunk",
+   "match": "admin-DLZV7EY5.js"
+  },
+  {
+   "file": "index.html",
+   "offset": 643811,
+   "offset_hex": "0x9d2e3",
+   "kind": "lazy-chunk",
+   "match": "gachacine-FHCVKXZH.js"
+  },
+  {
+   "file": "index.html",
+   "offset": 644606,
+   "offset_hex": "0x9d5fe",
+   "kind": "lazy-chunk",
+   "match": "dive-ZFHLNJKN.js"
+  },
+  {
+   "file": "sw.js",
+   "offset": 374,
+   "offset_hex": "0x176",
+   "kind": "sw-cache-name",
+   "match": "neon-escape-202612010409"
+  },
+  {
+   "file": "sw.js",
+   "offset": 519,
+   "offset_hex": "0x207",
+   "kind": "sw-admin-chunk",
+   "match": "admin-DLZV7EY5.js"
+  }
+ ],
+ "audio": {
+  "files": 162,
+  "bgm": 44,
+  "se": 90,
+  "voice": 28,
+  "largest_sampled_bytes": 2670803
+ }
+}
