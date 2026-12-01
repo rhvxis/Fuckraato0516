@@ -102,3 +102,11 @@ for private rooms (`room.priv || remove("lobby/"+code).catch(()=>{})`).
 See build-1349-diff.md. The mvCheck-under-a-real-host check is
 therefore unblocked, though not yet performed. None of the
 vulnerability-sweep findings were addressed in 1349.
+
+**Update (2026-12-02): performed.** See
+[mvcheck-validation.md](mvcheck-validation.md). The classic
+continuous-validation picture was not observed on the RTDB relay path:
+the host ignored the relay guest's stream for an opening window, adopted
+its current position once mid-match (a +25 m teleport included), and
+never applied it again — sustained 12/20 m/s drew no correction, while
+a +20 m vertical was never adopted.
