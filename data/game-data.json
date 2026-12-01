@@ -1876,5 +1876,26 @@
  },
  "corrections": {
   "Ni": "build/version constant 202612010409, not a hash seed"
- }
+ },
+ "rq_kinds_whitelist": [
+  "task",
+  "rescue",
+  "call",
+  "mobj",
+  "use",
+  "lock",
+  "punch",
+  "shoot",
+  "card",
+  "pgo",
+  "ixKit",
+  "ixSt",
+  "ixRs",
+  "ixAd",
+  "ixStop",
+  "ixSk",
+  "scan",
+  "lift",
+  "ride"
+ ]
 }
