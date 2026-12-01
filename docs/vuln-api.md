@@ -151,6 +151,16 @@ The result payload is almost entirely caller-asserted:
   and `sus`: cheat-suspicion flags for other players, both as computed —
   or invented — by the host's client.
 
+*Refinement (result-packet-anatomy.md, 2026-12-02): "final state" is
+only the `{team, st}` pair — the packet contains no prize, catches,
+tasks, score, or win/loss field for anyone. Economy outcomes never
+leave the room; they are applied locally from the host-authored `end`
+object, fully decoupled from this report (rewards can be applied with
+no report filed, and vice versa). Also: `sus.speed` is mislabeled —
+it carries the all-kinds mvCheck strike total unless a speed tally
+overwrites it, and the mvCheck rollback counter (`badN`) is
+consecutive, not cumulative: one clean record resets it.*
+
 The ticket binds the submission to (this account, this match); it binds
 nothing about the content. If the server records outcomes, stats, or
 anti-cheat flags from these submissions, a malicious host can fix results
