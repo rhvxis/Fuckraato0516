@@ -1,0 +1,50 @@
+{
+ "paths": {
+  "sys": {
+   "status": "ok",
+   "shape": "object(0 children: )"
+  },
+  "sys/owner": {
+   "status": "ok",
+   "shape": "object(0 children: )"
+  },
+  "sys/upd": {
+   "status": "ok",
+   "shape": "object(0 children: )"
+  },
+  "sys/maint": {
+   "status": "ok",
+   "shape": "object(0 children: )"
+  },
+  "admins/W9EQiaW9veaRMIkG9gEipRSmKGD2": {
+   "status": "ok",
+   "shape": "object(0 children: )"
+  },
+  "devs/W9EQiaW9veaRMIkG9gEipRSmKGD2": {
+   "status": "ok",
+   "shape": "object(0 children: )"
+  },
+  "sess/W9EQiaW9veaRMIkG9gEipRSmKGD2": {
+   "status": "ok",
+   "shape": "object(0 children: )"
+  },
+  "bans/W9EQiaW9veaRMIkG9gEipRSmKGD2": {
+   "status": "ok",
+   "shape": "object(0 children: )"
+  },
+  "limits/W9EQiaW9veaRMIkG9gEipRSmKGD2": {
+   "status": "ok",
+   "shape": "object(0 children: )"
+  },
+  "wallet/W9EQiaW9veaRMIkG9gEipRSmKGD2": {
+   "status": "ok",
+   "shape": "object(0 children: )"
+  }
+ },
+ "api": {
+  "season/mine": {
+   "status": 403,
+   "body": "{\"error\":\"origin\"}"
+  }
+ }
+}
