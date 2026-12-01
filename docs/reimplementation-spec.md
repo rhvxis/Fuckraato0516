@@ -24,6 +24,7 @@ match capture (wire-capture-3.md).
 | Validation | validation-1211.md | Proof by construction on build 1211: a from-spec client and host interoperating with the real client in both directions; the frame layout confirmed against a live client; a server-side regression that breaks private-room match start (atomic start update poisoned by the lobby delete) |
 | Vulnerability sweep | vulnerability-sweep.md (+ vuln-economy.md / vuln-multiplayer.md / vuln-api.md) | Dedicated security pass: save forgery, ranking poisoning, local gacha, forged match end, buyable host succession, client-side economy caps, and the /api gate stack under ~50 safe probes |
 | Vulnerability sweep 2 | vulnerability-sweep-2.md (+ vuln-social.md) | Account & social surface: the account code is a plaintext Firebase password keyed by the public friend code, deletion without re-auth, resettable device-ban id (1211 correction), client-written friend consent, presence exposure |
+| Build 1349 diff | build-1349-diff.md | Build 1.0.1+202612011349 vs 1211: the private-room start regression is fixed (lobby delete split out of the atomic start update); no vulnerability-sweep finding was addressed; everything else is obfuscator cosmetics |
 
 ## Corrections folded into this set
 

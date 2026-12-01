@@ -94,3 +94,11 @@ the regression is specific to private (code-join) rooms.
   needs a real host whose start update lands, which the regression above
   currently prevents in private rooms. Everything short of that step is
   verified, including the host-side write path the corrections travel on.
+
+**Update (build 1.0.1+202612011349, live by 2026-12-02): the regression
+is fixed.** The start update now carries only the three room paths; the
+lobby cleanup is a separate fire-and-forget remove, skipped entirely
+for private rooms (`room.priv || remove("lobby/"+code).catch(()=>{})`).
+See build-1349-diff.md. The mvCheck-under-a-real-host check is
+therefore unblocked, though not yet performed. None of the
+vulnerability-sweep findings were addressed in 1349.
