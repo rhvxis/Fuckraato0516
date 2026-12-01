@@ -1,0 +1,82 @@
+[
+ {
+  "near_id": "jail",
+  "offset": 708621,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "jail",
+  "offset": 725334,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "jail",
+  "offset": 740785,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "jail",
+  "offset": 805428,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "jail",
+  "offset": 837246,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "jail",
+  "offset": 840163,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "jail",
+  "offset": 872922,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "jail",
+  "offset": 910239,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "jail",
+  "offset": 920436,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "jail",
+  "offset": 991757,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "jail",
+  "offset": 1047472,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "jail",
+  "offset": 1108293,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "jail",
+  "offset": 1204791,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "jail",
+  "offset": 1275126,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "escape",
+  "offset": 1292513,
+  "spawn_points": 2
+ },
+ {
+  "near_id": "escape",
+  "offset": 1292795,
+  "spawn_points": 2
+ }
+]

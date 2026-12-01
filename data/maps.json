@@ -1,0 +1,58 @@
+{
+ "edo": {
+  "object_chars": 144,
+  "keys_sample": [
+   "theme",
+   "list"
+  ],
+  "spawns": 0
+ },
+ "gakkou": {
+  "object_chars": 150,
+  "keys_sample": [
+   "theme",
+   "list"
+  ],
+  "spawns": 0
+ },
+ "haibyoin": {
+  "object_chars": 151,
+  "keys_sample": [
+   "theme",
+   "list"
+  ],
+  "spawns": 0
+ },
+ "haikou": {
+  "object_chars": 153,
+  "keys_sample": [
+   "theme",
+   "list"
+  ],
+  "spawns": 0
+ },
+ "haioffice": {
+  "object_chars": 152,
+  "keys_sample": [
+   "theme",
+   "list"
+  ],
+  "spawns": 0
+ },
+ "pyramid": {
+  "object_chars": 139,
+  "keys_sample": [
+   "theme",
+   "list"
+  ],
+  "spawns": 0
+ },
+ "town": {
+  "object_chars": 125,
+  "keys_sample": [
+   "theme",
+   "list"
+  ],
+  "spawns": 0
+ }
+}

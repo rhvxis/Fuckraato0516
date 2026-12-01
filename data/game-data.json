@@ -1836,5 +1836,45 @@
   "se": 90,
   "voice": 28,
   "largest_sampled_bytes": 2670803
+ },
+ "device_fingerprint": {
+  "algorithm": "FNV-1a 32-bit",
+  "offset_basis": 2166136261,
+  "prime": 16777619,
+  "inputs": [
+   "userAgent",
+   "platform",
+   "language",
+   "timezone",
+   "screen max x min @devicePixelRatio",
+   "hardwareConcurrency",
+   "deviceMemory",
+   "maxTouchPoints",
+   "WebGL UNMASKED_RENDERER"
+  ],
+  "stored_as": "ne.did",
+  "used_for": "devBans/ device bans"
+ },
+ "gacha_logic": {
+  "rng": "Math.random() on the client (no server roll)",
+  "pickup_rule": "featured pool if Math.random() < puR / rates['SSR']",
+  "pity_in_save": true
+ },
+ "netcode": {
+  "signaling": "RTDB <room>/sig/ (offers/answers/candidates)",
+  "topology": "host + peers (host-authoritative)",
+  "fallback": "Firebase relay (TURN unset)",
+  "presence_version_field": "v = build number 202612010409"
+ },
+ "map_format": {
+  "definitions": 16,
+  "layers": [
+   "metadata (id/name/hue/half/terminals)",
+   "geometry (walls, hunterBox, spawns x12, items, itemN, missions, inside, amb, env lighting)"
+  ],
+  "decoration_rng": "seeded, seeds are dates: 20261112, 20261113, 20261122, 20261123, 20261125"
+ },
+ "corrections": {
+  "Ni": "build/version constant 202612010409, not a hash seed"
  }
 }

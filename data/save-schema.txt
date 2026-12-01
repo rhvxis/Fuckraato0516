@@ -1,0 +1,23 @@
+{
+  'name':'プレイヤー','char':'miko','skin':{
+    'miko':'default','ren':'default'
+  },'pet':'none','owned':['miko:default','ren:default','pet:none'],'drChars':[],'dr':{
+    'on':false,'name':'','at':0
+  },'emotes':[],'emoteSet':[],'coins':P0.beta?500:0,'paid':0,'gems':0,'tix':{
+    'g':0,'d':0,'p':0
+  },'xp':0,'claimedLv':1,'charXp':{
+    'miko':0,'ren':0
+  },'total':0,'best':0,'stats':{
+    'games':0,'wins':0,'runner':0,'runnerWins':0,'hunter':0,'hunterWins':0,'catches':0,'tasks':0,'escapes':0,'rescues':0
+  },'day':'','cq':{
+  },'gifts':[],'news':0,'friendCode':String(Math.floor(100000000+Math.random()*900000000)),'mode':0,'set':{
+    'q':'auto','fps':60,'bgm':0.7,'se':0.8,'sens':1,'inv':false,'voice':true,'shadow':true,'plock':true,'plockV':1,'saver':false,'shake':true,'punchR':true,'compass':true,'blink':true,'glow':'mid','res':'auto','dist':'mid','cloud':true,'fx':'mid','blob':true,'streamer':false,'hud':{
+    },'view':'tp','vvol':0.9,'opAll':false,'nUpd':true,'nFr':true,'nInv':true
+  },'acc':{
+    'head':'none','back':'none'
+  },'room':{
+    'time':300,'hunters':2,'runners':6,'diff':1
+  },'sea':P0.key,'welcomed':false,'play':0,'map':'random','role':'random','tut':{
+    'home':false,'game':false
+  },'installHide':0,'_rev':0,'_dirty':false
+}
