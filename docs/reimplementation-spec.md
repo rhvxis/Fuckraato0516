@@ -25,6 +25,7 @@ match capture (wire-capture-3.md).
 | Vulnerability sweep | vulnerability-sweep.md (+ vuln-economy.md / vuln-multiplayer.md / vuln-api.md) | Dedicated security pass: save forgery, ranking poisoning, local gacha, forged match end, buyable host succession, client-side economy caps, and the /api gate stack under ~50 safe probes |
 | Vulnerability sweep 2 | vulnerability-sweep-2.md (+ vuln-social.md) | Account & social surface: the account code is a plaintext Firebase password keyed by the public friend code, deletion without re-auth, resettable device-ban id (1211 correction), client-written friend consent, presence exposure |
 | Build 1349 diff | build-1349-diff.md | Build 1.0.1+202612011349 vs 1211: the private-room start regression is fixed (lobby delete split out of the atomic start update); no vulnerability-sweep finding was addressed; everything else is obfuscator cosmetics |
+| Vulnerability sweep 3 | vulnerability-sweep-3.md (+ vuln-client.md) | Client attack surface: the m-message `from` field is self-asserted, so every host-only message kind is spoofable (forged snap/toasts/teleports/phantom hunters, block-list bypass); WebRTC sig churn; parser throw sites; and the negatives — XSS fully escaped, no prototype pollution, no deep links |
 
 ## Corrections folded into this set
 
