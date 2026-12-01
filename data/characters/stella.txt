@@ -1,0 +1,3 @@
+{
+    'eyes':'prism','mouth':'open','marks':['star']
+  }

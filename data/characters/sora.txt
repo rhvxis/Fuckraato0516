@@ -1,0 +1,3 @@
+{
+    'eyes':'hunt','mouth':'line','cheek':'none','marks':['paint']
+  }

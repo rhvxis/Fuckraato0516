@@ -1,0 +1,3 @@
+{
+    'eyes':'bold','mouth':'smile','marks':['band']
+  }

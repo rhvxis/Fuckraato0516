@@ -1,0 +1,3 @@
+{
+    'eyes':'cyber','mouth':'line','marks':['circuit']
+  }

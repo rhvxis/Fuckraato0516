@@ -1,0 +1,3 @@
+{
+    'eyes':'flame','mouth':'grin','brow':'angry','marks':['scar']
+  }

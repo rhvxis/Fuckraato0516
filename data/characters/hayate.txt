@@ -1,0 +1,3 @@
+{
+    'eyes':'ninja','mouth':'line','brow':'angry','marks':['scar']
+  }

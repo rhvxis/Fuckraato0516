@@ -1,0 +1,3 @@
+{
+    'eyes':'rose','mouth':'o','marks':['mole']
+  }

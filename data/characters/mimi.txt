@@ -1,0 +1,3 @@
+{
+    'eyes':'cat','mouth':'cat','marks':['whisk']
+  }

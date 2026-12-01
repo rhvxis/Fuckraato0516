@@ -1,0 +1,3 @@
+{
+    'eyes':'cross','mouth':'smile','cheek':'round'
+  }

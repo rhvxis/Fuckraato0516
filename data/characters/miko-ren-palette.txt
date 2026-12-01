@@ -1,0 +1,7 @@
+{
+  'miko':{
+    'bg':'#3a2a8a','skin':'#ffe0cf','hair':'#ff8cc6','hair2':'#ff6fb3','acc':'#2fe0ff','eye':'#ff4fb0'
+  },'ren':{
+    'bg':'#123a8a','skin':'#f5d6c0','hair':'#dfe6f2','hair2':'#b8c4d8','band':'#1a1c24','acc':'#b8ff3d','eye':'#2fc7a8'
+  }
+}

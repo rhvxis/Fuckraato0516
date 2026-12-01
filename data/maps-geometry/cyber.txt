@@ -1,0 +1,13 @@
+{
+  'id':'cyber','name':'サイバー待機室','sub':'全タスクの練習・全マップへの扉','hue':'linear-gradient(135deg,#7fe8ff,#2f8cff)','lobby':true,'half':28,'lim':22,'circ':b2,'bounds':[[-b2,-b2,b2,b2]],'tunTop':kB+d0,'tunExit':kB,'terminals':bI,'tkFixed':DI,'rescue':[{
+    'x':0,'z':-40,'r':0
+  }],'jail':{
+    'x':0,'z':-46,'r':2.9,'y':-80
+  },'hunterBox':{
+    'x':0,'z':-52,'r':0
+  },'exits':[{
+    'x':0,'z':40,'axis':'z','dir':1
+  }],'spawns':[[0,0],[1.5,0],[-1.5,0],[0,1.5],[0,-1.5],[1.2,1.2],[-1.2,-1.2],[1.2,-1.2]],'items':[],'missions':[],'inside':[],'blip':[999,999],'amb':[],'doors':[],'labels':[],'env':{
+    'sun':OA([0.35,0.8,0.45]),'sunC':[0.9,0.93,1],'skyC':[0.24,0.38,0.78],'gndC':[0.12,0.18,0.44],'em':1.7,'fogC':[0.42,0.74,1],'fogD':0.0016,'top':[0.08,0.42,0.98],'mid':[0.3,0.7,1],'hor':[0.62,0.88,1],'sunDisc':[0,0,0],'stars':0,'spec':0.55,'clouds':0.45,'cloudC':[1.05,1.07,1.12],'cloudG':[0.82,0.92,1]
+  }
+}

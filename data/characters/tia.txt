@@ -1,0 +1,3 @@
+{
+    'eyes':'gem','mouth':'smile','marks':['tear']
+  }

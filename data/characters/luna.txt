@@ -1,0 +1,3 @@
+{
+    'eyes':'moon','mouth':'line','marks':['moon']
+  }

@@ -1,0 +1,3 @@
+{
+    'bg':'#3a2a8a','skin':'#ffe0cf','hair':'#ff8cc6','hair2':'#ff6fb3','acc':'#2fe0ff','eye':'#ff4fb0'
+  }
