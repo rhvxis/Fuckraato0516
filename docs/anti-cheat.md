@@ -70,3 +70,10 @@ single-session enforcement sit underneath.
 Verdict: it's a *politeness layer* — it stops noisy accidents, replayed
 packets and lazy flooding, and gives the operator a report. Against anyone
 who has read the client (i.e. anyone), it is decorative.
+
+**1211 note (vulnerability sweep 2):** the device id changed. In 1211
+`did` is no longer the FNV-1a fingerprint — `Hl()` mints a random
+`"d"+base36(CSPRNG)` id stored in localStorage/cookie/IndexedDB, so a
+device ban is evaded by clearing site data. The real fingerprint
+(`Rl()`: WebGL/Intl/navigator) is recorded in `devs/<uid>/<did>` for
+admin correlation but never enforced. See vuln-social.md §3.
