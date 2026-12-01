@@ -22,6 +22,7 @@ match capture (wire-capture-3.md).
 | Accounts & backend | admin-surface.md, wire-capture-2.md, pipeline-and-protocol.md | Auth/account model, RTDB layout and measured rules, the `/api/*` surface and its Origin gate, staff roles |
 | Anti-cheat | anti-cheat.md, anti-cheat-2.md | rqOk gate, mvCheck movement validation, sus taxonomy, witness system |
 | Validation | validation-1211.md | Proof by construction on build 1211: a from-spec client and host interoperating with the real client in both directions; the frame layout confirmed against a live client; a server-side regression that breaks private-room match start (atomic start update poisoned by the lobby delete) |
+| Vulnerability sweep | vulnerability-sweep.md (+ vuln-economy.md / vuln-multiplayer.md / vuln-api.md) | Dedicated security pass: save forgery, ranking poisoning, local gacha, forged match end, buyable host succession, client-side economy caps, and the /api gate stack under ~50 safe probes |
 
 ## Corrections folded into this set
 

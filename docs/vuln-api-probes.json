@@ -1,0 +1,231 @@
+{
+ "guestUid": "qUeLeGS4qNR8yT4UB8s3jy0ANWy1",
+ "at": "2026-12-01T13:45:01.211Z",
+ "probes": [
+  {
+   "name": "GET /api/pay/status (no token)",
+   "status": 200,
+   "body": "{\"on\":true,\"open\":true,\"openAt\":\"2026-12-01T00:00:00+09:00\",\"packs\":[{\"id\":\"c160\",\"coins\":160,\"jpy\":160},{\"id\":\"c500\",\"coins\":500,\"jpy\":480},{\"id\":\"c1050\",\"coins\":1050,\"jpy\":980},{\"id\":\"c2200\",\"coins\":2200,\"jpy\":1960},{\"id\":\"c5800\",\"coins\":5800,\"jpy\":4900}]}"
+  },
+  {
+   "name": "GET /api/pay/status (guest token)",
+   "status": 200,
+   "body": "{\"on\":true,\"open\":true,\"openAt\":\"2026-12-01T00:00:00+09:00\",\"packs\":[{\"id\":\"c160\",\"coins\":160,\"jpy\":160},{\"id\":\"c500\",\"coins\":500,\"jpy\":480},{\"id\":\"c1050\",\"coins\":1050,\"jpy\":980},{\"id\":\"c2200\",\"coins\":2200,\"jpy\":1960},{\"id\":\"c5800\",\"coins\":5800,\"jpy\":4900}],\"age\":null}"
+  },
+  {
+   "name": "GET /api/pay/status (garbage token)",
+   "status": 200,
+   "body": "{\"on\":true,\"open\":true,\"openAt\":\"2026-12-01T00:00:00+09:00\",\"packs\":[{\"id\":\"c160\",\"coins\":160,\"jpy\":160},{\"id\":\"c500\",\"coins\":500,\"jpy\":480},{\"id\":\"c1050\",\"coins\":1050,\"jpy\":980},{\"id\":\"c2200\",\"coins\":2200,\"jpy\":1960},{\"id\":\"c5800\",\"coins\":5800,\"jpy\":4900}]}"
+  },
+  {
+   "name": "GET /api/push/key (no headers)",
+   "status": 200,
+   "body": "{\"key\":\"BF1tTicOvVXbrXVDFnihLldGLxFxi-UE72tMWERvA2buxQo_O1019qlynbIZX2O_43j2b5cAwlO5D05kp9QaOqI\"}"
+  },
+  {
+   "name": "POST /api/dr/rib (Origin ok + guest token)",
+   "status": 200,
+   "body": "{\"linked\":false}"
+  },
+  {
+   "name": "POST /api/dr/rib (NO Origin + guest token)",
+   "status": 403,
+   "body": "{\"error\":\"origin\"}"
+  },
+  {
+   "name": "POST /api/dr/rib (Origin evil.example + guest token)",
+   "status": 403,
+   "body": "{\"error\":\"origin\"}"
+  },
+  {
+   "name": "POST /api/dr/rib (Origin http://localhost:8080 + guest token)",
+   "status": 403,
+   "body": "{\"error\":\"origin\"}"
+  },
+  {
+   "name": "POST /api/dr/rib (Origin ok, NO token)",
+   "status": 401,
+   "body": "{\"error\":\"auth\"}"
+  },
+  {
+   "name": "POST /api/dr/rib (Origin ok, garbage token)",
+   "status": 401,
+   "body": "{\"error\":\"auth\"}"
+  },
+  {
+   "name": "POST /api/dr/rib (Origin ok, expired-shaped token)",
+   "status": 401,
+   "body": "{\"error\":\"auth\"}"
+  },
+  {
+   "name": "GET /api/match/open (wrong method)",
+   "status": 405,
+   "body": "{\"error\":\"method\"}"
+  },
+  {
+   "name": "PUT /api/match/open (wrong method)",
+   "status": 405,
+   "body": "{\"error\":\"method\"}"
+  },
+  {
+   "name": "POST /api/match/bogus (unknown action)",
+   "status": 400,
+   "body": "{\"error\":\"bad\"}"
+  },
+  {
+   "name": "GET /api/nonexistent-route",
+   "status": 200,
+   "body": "<!doctype html>\n<html lang=\"ja\">\n<head>\n<meta charset=\"utf-8\">\n<link rel=\"preconnect\" href=\"https://www.gstatic.com\" crossorigin><link rel=\"preconnect\" href=\"https://identitytoolkit.googleapis.com\"><link rel=\"preconnect\" href=\"https://securetoken.googleapis.com\"><link rel=\"preconnect\" href=\"https://"
+  },
+  {
+   "name": "POST /api/match (bare, no action)",
+   "status": 400,
+   "body": "{\"error\":\"bad\"}"
+  },
+  {
+   "name": "POST /api/match/ (trailing slash only)",
+   "status": 400,
+   "body": "{\"error\":\"bad\"}"
+  },
+  {
+   "name": "POST /api/match/open {} (Origin ok, NO token)",
+   "status": 401,
+   "body": "{\"error\":\"auth\"}"
+  },
+  {
+   "name": "POST /api/match/open {} (Origin ok + guest token)",
+   "status": 400,
+   "body": "{\"error\":\"bad\"}"
+  },
+  {
+   "name": "POST /api/match/open {uids: \"notarray\"} (guest token)",
+   "status": 400,
+   "body": "{\"error\":\"bad\"}"
+  },
+  {
+   "name": "POST /api/match/join {} (guest token)",
+   "status": 400,
+   "body": "{\"error\":\"bad\"}"
+  },
+  {
+   "name": "POST /api/match/join {m: \"bogus-id\"} (guest token)",
+   "status": 404,
+   "body": "{\"error\":\"nomatch\"}"
+  },
+  {
+   "name": "POST /api/match/result {} (guest token, empty = validation shape only)",
+   "status": 400,
+   "body": "{\"error\":\"bad\"}"
+  },
+  {
+   "name": "POST /api/season/prize {} (guest token)",
+   "status": 400,
+   "body": "{\"error\":\"season\"}"
+  },
+  {
+   "name": "POST /api/season/prize {key:\"nope\"} (guest token)",
+   "status": 400,
+   "body": "{\"error\":\"season\"}"
+  },
+  {
+   "name": "POST /api/season/mine {} (guest token)",
+   "status": 400,
+   "body": "{\"error\":\"season\"}"
+  },
+  {
+   "name": "GET /api/season/arc?key=nope (guest token)",
+   "status": 400,
+   "body": "{\"error\":\"season\"}"
+  },
+  {
+   "name": "GET /api/season/arc?key=nope (NO token)",
+   "status": 401,
+   "body": "{\"error\":\"auth\"}"
+  },
+  {
+   "name": "GET /api/season/keep?key=nope (guest token)",
+   "status": 400,
+   "body": "{\"error\":\"season\"}"
+  },
+  {
+   "name": "POST /api/season/prize {} (NO Origin + guest token)",
+   "status": 403,
+   "body": "{\"error\":\"origin\"}"
+  },
+  {
+   "name": "POST /api/pay/spend {} (guest token)",
+   "status": 403,
+   "body": "{\"error\":\"link\",\"msg\":\"購入するには、先にアカウント連携（Google・メール・アカウントコード）をしてください\"}"
+  },
+  {
+   "name": "POST /api/pay/spend {item:\"bp\"} (guest token, zero balance)",
+   "status": 403,
+   "body": "{\"error\":\"link\",\"msg\":\"購入するには、先にアカウント連携（Google・メール・アカウントコード）をしてください\"}"
+  },
+  {
+   "name": "POST /api/pay/checkout {pack:\"nope\"} (guest token)",
+   "status": 403,
+   "body": "{\"error\":\"link\",\"msg\":\"購入するには、先にアカウント連携（Google・メール・アカウントコード）をしてください\"}"
+  },
+  {
+   "name": "POST /api/pay/spend {} (NO token)",
+   "status": 401,
+   "body": "{\"error\":\"auth\"}"
+  },
+  {
+   "name": "POST /api/acct/delete {} (NO token)",
+   "status": 401,
+   "body": "{\"error\":\"auth\"}"
+  },
+  {
+   "name": "POST /api/acct/delete {} (garbage token)",
+   "status": 401,
+   "body": "{\"error\":\"auth\"}"
+  },
+  {
+   "name": "POST /api/acct/delete {} (NO Origin, NO token)",
+   "status": 403,
+   "body": "{\"error\":\"origin\"}"
+  },
+  {
+   "name": "POST /api/invite/code {} (NO token)",
+   "status": 401,
+   "body": "{\"error\":\"auth\"}"
+  },
+  {
+   "name": "POST /api/invite/code {} (garbage token)",
+   "status": 401,
+   "body": "{\"error\":\"auth\"}"
+  },
+  {
+   "name": "POST /api/invite/use {} (NO token)",
+   "status": 401,
+   "body": "{\"error\":\"auth\"}"
+  },
+  {
+   "name": "POST /api/invite/bogus {} (guest token)",
+   "status": 404,
+   "body": "{\"error\":\"not found\"}"
+  },
+  {
+   "name": "POST /api/push/notify {} (guest token)",
+   "status": 400,
+   "body": "{\"error\":\"bad\"}"
+  },
+  {
+   "name": "POST /api/push/broadcast {} (guest token)",
+   "status": 403,
+   "body": "{\"error\":\"admin\"}"
+  },
+  {
+   "name": "POST /api/push/broadcast {} (NO token)",
+   "status": 401,
+   "body": "{\"error\":\"auth\"}"
+  },
+  {
+   "name": "POST /api/push/notify {} (NO token)",
+   "status": 401,
+   "body": "{\"error\":\"auth\"}"
+  }
+ ]
+}
