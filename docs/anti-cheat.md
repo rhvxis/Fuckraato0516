@@ -52,6 +52,11 @@ single-session enforcement sit underneath.
    localStorage before syncing. No signature/HMAC over results was found
    in the client; whatever stops edited saves can only be the RTDB rules,
    which are not shipped and could not be verified.
+   *Correction (later find):* match results themselves are submitted to a
+   ticketed same-origin server API (`/api/match/`, see
+   `docs/complete-systems.md`) with independent witness reports — a real
+   checkpoint for match outcomes. It does not cover the gacha/save economy
+   above, and the server's own validation is not in the client.
 5. **Bans are cheap to evade.** The device id is an FNV-1a hash of
    user-agent, screen, and WebGL renderer strings — a different browser or
    GPU string is a "new device". Account bans are per-uid and accounts are

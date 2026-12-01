@@ -1,0 +1,11 @@
+{
+      'zThink':[0.5,0.3],'zSight':0.72,'zReact':0.65,'zSpd':0.92,'zSearch':4,'zBurst':0.35,'zAmbush':0,'zIdle':2.2,'hSee':10,'hReact':0.55,'hSpd':0.93,'hHold':1.3,'hItem':0.35,'hSmart':0,'hDark':0,'hQuit':0.25,'tThink':[0.9,0.5],'tNoise':0.9,'tSpd':0.9,'tTackle':0.08,'tItem':0.35,'tDodge':0,'tWant':2200
+    }
+
+{
+      'zThink':[0.3,0.14],'zSight':1,'zReact':0.35,'zSpd':1,'zSearch':6,'zBurst':0.8,'zAmbush':0.2,'zIdle':1.5,'hSee':14,'hReact':0.28,'hSpd':1,'hHold':1,'hItem':0.75,'hSmart':0.5,'hDark':0.3,'hQuit':0.1,'tThink':[0.6,0.4],'tNoise':0.4,'tSpd':0.97,'tTackle':0.3,'tItem':0.75,'tDodge':0.4,'tWant':4000
+    }
+
+{
+      'zThink':[0.2,0.08],'zSight':1.18,'zReact':0.15,'zSpd':1.05,'zSearch':9,'zBurst':1,'zAmbush':0.55,'zIdle':0.7,'hSee':18,'hReact':0.1,'hSpd':1,'hHold':0.85,'hItem':1,'hSmart':1,'hDark':0.7,'hQuit':0,'tThink':[0.4,0.25],'tNoise':0.12,'tSpd':1.02,'tTackle':0.55,'tItem':1,'tDodge':0.85,'tWant':6000
+    }

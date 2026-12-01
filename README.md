@@ -53,3 +53,17 @@ structure, strings, numbers and logic read fine after decryption. Static
 analysis of a publicly served client — no writes were made to the service
 and its database was never read. The deobfuscated code remains the property
 of its original author.
+
+## Documentation index
+
+- `docs/analysis-report.md` — full analysis report
+- `docs/obfuscation-spec.md` — the transform, measured and reproduced
+- `docs/deep-dive.md` — fingerprint, save format, gacha logic, netcode, maps
+- `docs/functions.md` + `data/functions.tsv` — camera/player/physics/AI, all 1,499 functions
+- `docs/combat-and-jail.md` — catch判定, jail flow, colliders
+- `docs/actor-system.md` — Ent/Actor, ctl authority, CPU brain, anim selection
+- `docs/pipeline-and-protocol.md` — shaders, room protocol, match economy
+- `docs/anti-cheat.md` — rqOk/sus review and its limits
+- `docs/commands-and-offsets.md` — 19 rq kinds, key code excerpts, offsets
+- `docs/deeper-read.md` — transport paths, snapshot anatomy, interactions
+- `docs/complete-systems.md` — /api/match server, infection jobs/Q, difficulty tables, missions
