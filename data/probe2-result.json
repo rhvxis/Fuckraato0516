@@ -1,0 +1,108 @@
+{
+ "roots": {
+  "admins": {
+   "status": "permission_denied"
+  },
+  "backups": {
+   "status": "permission_denied"
+  },
+  "bans": {
+   "status": "permission_denied"
+  },
+  "blocks": {
+   "status": "permission_denied"
+  },
+  "codes": {
+   "status": "permission_denied"
+  },
+  "devBans": {
+   "status": "permission_denied"
+  },
+  "devs": {
+   "status": "permission_denied"
+  },
+  "ent": {
+   "status": "permission_denied"
+  },
+  "friends": {
+   "status": "permission_denied"
+  },
+  "gifts": {
+   "status": "permission_denied"
+  },
+  "inqs": {
+   "status": "permission_denied"
+  },
+  "inquiries": {
+   "status": "permission_denied"
+  },
+  "invites": {
+   "status": "permission_denied"
+  },
+  "limits": {
+   "status": "permission_denied"
+  },
+  "lobby": {
+   "status": "ok",
+   "shape": "object(0 children)"
+  },
+  "news": {
+   "status": "ok",
+   "shape": "object(0 children)"
+  },
+  "newsImg": {
+   "status": "permission_denied"
+  },
+  "players": {
+   "status": "permission_denied"
+  },
+  "pub": {
+   "status": "permission_denied"
+  },
+  "pushsubs": {
+   "status": "permission_denied"
+  },
+  "rank": {
+   "status": "ok",
+   "shape": "object(0 children)"
+  },
+  "redeem": {
+   "status": "permission_denied"
+  },
+  "ribs": {
+   "status": "permission_denied"
+  },
+  "rooms": {
+   "status": "permission_denied"
+  },
+  "secret": {
+   "status": "permission_denied"
+  },
+  "seen": {
+   "status": "permission_denied"
+  },
+  "sess": {
+   "status": "permission_denied"
+  },
+  "sig": {
+   "status": "permission_denied"
+  },
+  "status": {
+   "status": "permission_denied"
+  },
+  "users": {
+   "status": "permission_denied"
+  },
+  "wallet": {
+   "status": "permission_denied"
+  }
+ },
+ "api": {
+  "open": {
+   "status": 405,
+   "keys": [
+    "error"
+   ]
+  }
+ }
+}
