@@ -83,8 +83,10 @@ The identical client code shipped in the 0822 build, where the same
 update succeeded in a private room (capture 81149), so the breakage
 comes from a server-side rules change that accompanied the 1211
 hardening release (room-creation rate limit `rlim`, economy caps).
-Quick-match rooms create a `lobby/<code>` entry, so they may be
-unaffected if the creator's delete of an existing entry is permitted.
+Quick-match rooms create a `lobby/<code>` entry; deleting that existing
+entry succeeds (verified with the same synthetic setup), so the full
+4-path start update lands and **public/quick rooms are unaffected** —
+the regression is specific to private (code-join) rooms.
 
 ## Still unvalidated
 
