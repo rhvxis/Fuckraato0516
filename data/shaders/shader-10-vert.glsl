@@ -1,0 +1,4 @@
+attribute vec3 aP;attribute vec3 aN;attribute vec4 aC;attribute vec3 aO;uniform mat4 uVP,uM;uniform vec3 uCam;uniform float uFog,uW;uniform float uEG[16];varying vec3 vC;varying vec2 vQ;varying float vL;
+void main(){vec3 A=(uM*vec4(aP,1.)).xyz,B=(uM*vec4(aN,1.)).xyz;vec3 D=B-A;float len=length(D);vec3 d=D/max(len,1e-4);float e=aO.y;vec3 P=mix(A,B,e);vec3 tc=uCam-P;float dc=length(tc);
+vec3 s=cross(d,tc/max(dc,1e-4));float sl=length(s);s=sl>1e-3?s/sl:vec3(0.,1.,0.);float w=aC.w*uW;vec3 pos=P+s*aO.x*w+d*(e*2.-1.)*w;
+vQ=vec2(aO.x,e*(2.+len/w)-1.);vL=len/w;vC=aC.rgb*uEG[int(aO.z+.5)]*exp(-dc*uFog)*smoothstep(.4,1.6,dc);gl_Position=uVP*vec4(pos,1.);}

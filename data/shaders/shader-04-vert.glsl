@@ -1,0 +1,1 @@
+attribute vec3 aP;attribute vec4 aN;uniform mat4 uSVP,uM;uniform mat4 uB[16];void main(){gl_Position=uSVP*uM*uB[int(aN.w+.5)]*vec4(aP,1.);}

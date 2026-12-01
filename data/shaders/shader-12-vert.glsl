@@ -1,0 +1,1 @@
+attribute vec3 aP;uniform mat4 uVP;uniform vec4 uB;varying vec2 vO;void main(){vO=aP.xz;gl_Position=uVP*vec4(uB.x+aP.x*uB.w,uB.y+.02,uB.z+aP.z*uB.w,1.);}

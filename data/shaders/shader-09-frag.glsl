@@ -1,0 +1,1 @@
+precision mediump float;varying vec4 vC;varying vec2 vO;uniform float uI;void main(){float r=dot(vO,vO);float a=max(1.-r,0.);a=a*a*(.55+.45*exp(-r*12.));float m=max(vC.r,max(vC.g,vC.b));gl_FragColor=vec4((vC.rgb*a+vec3(exp(-r*34.)*.3*m))*uI,1.);}

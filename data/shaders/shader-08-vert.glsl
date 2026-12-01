@@ -1,0 +1,3 @@
+attribute vec3 aP;attribute vec4 aC;attribute vec4 aO;uniform mat4 uVP;uniform vec3 uR,uU,uCam,uOff,uTg;uniform float uTime,uSz,uMapG;uniform float uEG[16];varying vec4 vC;varying vec2 vO;
+void main(){if(aC.a>0.&&uCam.y>aC.a+.05){vC=vec4(0.);vO=vec2(0.);gl_Position=vec4(2.,2.,2.,1.);return;}vec3 c=aP+uOff;float d=length(uCam-c);float f=clamp((d-1.5)/3.,0.,1.)*clamp((160.-d)/40.,0.,1.);float fl=.85+.15*sin(uTime*(3.+aO.z*.7)+aO.z*17.);
+vec3 pl=(uCam-c)/max(d,.01)*min(min(aO.z*uSz*.7,1.2),max(d-1.,0.)*.5);pl.y=mix(pl.y,min(pl.y,.2),max(uMapG,step(.5,aO.w)));vec3 w=c+(uR*aO.x+uU*aO.y)*aO.z*uSz+pl;vO=aO.xy;vC=vec4(aC.rgb*uTg*f*fl*uEG[int(aO.w+.5)],1.);gl_Position=uVP*vec4(w,1.);}

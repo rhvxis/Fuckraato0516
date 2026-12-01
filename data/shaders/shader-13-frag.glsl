@@ -1,0 +1,1 @@
+precision mediump float;varying vec2 vO;uniform float uA;void main(){float r=dot(vO,vO);float a=(1.-smoothstep(.2,1.,r))*uA;gl_FragColor=vec4(vec3(1.-a),1.);}
